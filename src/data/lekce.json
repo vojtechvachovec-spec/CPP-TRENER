@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nazev": "1. Základní symboly a závorky",
+    "popis": "Procvičení středníků, složených a hranatých závorek.",
+    "kod": "; ; {} [] () { } [ ] ( );\nint a = 0; int b = 1;\nint pole[5] = {1, 2, 3, 4, 5};"
+  },
+  {
+    "id": 2,
+    "nazev": "2. Operátory a vstup/výstup",
+    "popis": "Proudy cout, cin, šipky <<, >> a uvozovky.",
+    "kod": "#include <iostream>\nstd::cout << \"Ahoj svete!\" << std::endl;\nint x; std::cin >> x;"
+  },
+  {
+    "id": 3,
+    "nazev": "3. Datové typy a proměnné",
+    "popis": "Deklarace int, double, char, bool a string.",
+    "kod": "int vek = 17;\ndouble prumer = 1.75;\nchar znak = 'A';\nbool hotovo = true;\nstd::string jmeno = \"Vojta\";"
+  },
+  {
+    "id": 4,
+    "nazev": "4. Podmínky if / else",
+    "popis": "Porovnávání ==, !=, logické operátory && a ||.",
+    "kod": "if (vek >= 18 && hotovo != false) {\n    std::cout << \"Pristup povolen\";\n} else {\n    std::cout << \"Pristup zamitnut\";\n}"
+  },
+  {
+    "id": 5,
+    "nazev": "5. Cykly for a while",
+    "popis": "Iterace, inkrementace i++ a bloky cyklů.",
+    "kod": "for (int i = 0; i < 10; i++) {\n    suma += i;\n}\nwhile (pocet > 0) {\n    pocet--;\n}"
+  },
+  {
+    "id": 6,
+    "nazev": "6. Funkce a parametry",
+    "popis": "Návratové typy, parametry a klíčové slovo return.",
+    "kod": "int secti(int a, int b) {\n    return a + b;\n}\nvoid vypis(int vysledek) {\n    std::cout << vysledek << '\\n';\n}"
+  },
+  {
+    "id": 7,
+    "nazev": "7. Ukazatele a reference",
+    "popis": "Práce s adresou &, dereferencí * a nullptr.",
+    "kod": "int hodnota = 42;\nint* ptr = &hodnota;\nint& ref = hodnota;\nif (ptr != nullptr) {\n    *ptr = 100;\n}"
+  },
+  {
+    "id": 8,
+    "nazev": "8. Kompletní C++ program",
+    "popis": "Celá kostra programu se sčítáním prvků pole.",
+    "kod": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int cisla[3] = {10, 20, 30};\n    int soucet = 0;\n    for (int i = 0; i < 3; i++) {\n        soucet += cisla[i];\n    }\n    cout << \"Vysledek: \" << soucet << endl;\n    return 0;\n}"
+  }
+]
